@@ -1,10 +1,6 @@
 <div align="center">
 
-# Halo! 👋 Saya Reza Elfano Putra
-
-### Developer pemula yang belajar sambil bikin 🚀
-
-*Ide dan arahnya dari saya, kodenya ditulis bareng AI.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1342A0,100:171C20&height=180&section=header&text=Reza%20Elfano%20Putra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20pemula%20yang%20belajar%20sambil%20bikin&descAlignY=58&descSize=16" alt="Reza Elfano Putra" />
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20Saya-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285129361136)
 [![GitHub](https://img.shields.io/badge/GitHub-ZenzzXD-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZenzzXD)
@@ -15,14 +11,16 @@
 
 ## 🙋 Tentang Saya
 
-Aku developer pemula yang lebih sering **vibe coding**. Awalnya cuma penasaran gimana kode bisa menghidupkan ide. Sampai sekarang masih banyak yang belum aku pahami, jadi aku belajar sambil bikin — penasaran dulu, paham belakangan.
+Halo! Aku **Reza Elfano Putra**, developer pemula yang suka membangun aplikasi dan web tools yang simpel tapi kepakai. Awalnya cuma penasaran gimana kode bisa menghidupkan ide — sampai sekarang masih banyak yang belum aku pahami, jadi aku belajar sambil bikin: penasaran dulu, paham belakangan.
 
-- 🌱 Lagi belajar sambil ngembangin project sendiri
-- 📱 Suka bikin aplikasi Android dan web tools yang simpel tapi kepakai
-- 🤖 Nulis kode bareng AI, tapi ide dan arahnya tetap dari aku
-- 💬 Terbuka buat ngobrol soal project dan ide baru
+- 🌱 Lagi fokus ngembangin project sendiri sambil terus belajar hal baru
+- 📱 Suka bikin aplikasi Android dan web tools yang ringan dan gampang dipakai
+- 🎯 Percaya project kecil yang selesai lebih berharga daripada rencana besar yang nggak jalan
+- 💬 Terbuka buat ngobrol soal project, ide, atau sekadar tukar pengalaman
 
 ## 🛠️ Tech Stack
+
+<div align="center">
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
@@ -32,6 +30,8 @@ Aku developer pemula yang lebih sering **vibe coding**. Awalnya cuma penasaran g
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+</div>
 
 ## 📊 Statistik GitHub
 
@@ -45,14 +45,20 @@ Aku developer pemula yang lebih sering **vibe coding**. Awalnya cuma penasaran g
 
 ## 📬 Kontak
 
-Punya ide atau mau tanya soal project aku? Chat aja lewat WhatsApp.
+Punya ide atau mau tanya soal project aku? Chat aja lewat WhatsApp, aku bales secepatnya.
+
+<div align="center">
 
 [![WhatsApp](https://img.shields.io/badge/%2B62%20851--2936--1136-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285129361136)
+
+</div>
 
 ---
 
 <div align="center">
 
 *One project at a time.* ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171C20,100:1342A0&height=100&section=footer" alt="" />
 
 </div>
