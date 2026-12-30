@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1342A0,100:171C20&height=180&section=header&text=Reza%20Elfano%20Putra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20pemula%20yang%20belajar%20sambil%20bikin&descAlignY=58&descSize=16" alt="Reza Elfano Putra" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1342A0,100:171C20&height=180&section=header&text=ZenzzXD&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20pemula%20yang%20belajar%20sambil%20bikin&descAlignY=58&descSize=16" alt="ZenzzXD" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-ZenzzXD-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZenzzXD)
 
@@ -10,7 +10,7 @@
 
 ## 🙋 Tentang Saya
 
-Halo! Aku **Reza Elfano Putra**, developer pemula yang suka membangun aplikasi dan web tools yang simpel tapi kepakai. Awalnya cuma penasaran gimana kode bisa menghidupkan ide — sampai sekarang masih banyak yang belum aku pahami, jadi aku belajar sambil bikin: penasaran dulu, paham belakangan.
+Halo! Aku **ZenzzXD**, developer pemula yang suka membangun aplikasi dan web tools yang simpel tapi kepakai. Awalnya cuma penasaran gimana kode bisa menghidupkan ide — sampai sekarang masih banyak yang belum aku pahami, jadi aku belajar sambil bikin: penasaran dulu, paham belakangan.
 
 - 🌱 Lagi fokus ngembangin project sendiri sambil terus belajar hal baru
 - 📱 Suka bikin aplikasi Android dan web tools yang ringan dan gampang dipakai
